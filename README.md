@@ -1,16 +1,15 @@
-## Hi there 👋
+Nirgranth Shah
 
-<!--
-**nirgranth/nirgranth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend & Algorithmic Developer
 
-Here are some ideas to get you started:
+I build software, break it apart, understand how it works, and occasionally build something completely unnecessary just because I can.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Backend systems, algorithmic trading, automation, desktop applications, developer tools, and interactive 3D experiments.
+
+🌐 Website: https://nixos.fyi/
+
+💻 GitHub: https://github.com/nirgranth
+
+✉️ Email: nirgranthshah@gmail.com
+
+Self-proclaimed programmer. Professionally, I even get paid for it.
