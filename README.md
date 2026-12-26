@@ -2,7 +2,7 @@ Nirgranth Shah
 
 Backend & Algorithmic Developer
 
-I build software, break it apart, understand how it works, and occasionally build something completely unnecessary just because I can.
+I build things, break it apart, understand how it works, and occasionally build something completely unnecessary just because I can.
 
 Backend systems, algorithmic trading, automation, desktop applications, developer tools, and interactive 3D experiments.
 
